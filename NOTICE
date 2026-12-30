@@ -1,0 +1,18 @@
+Wake Word
+Copyright 2026 OliverCastleton
+
+Third-party components:
+
+- The sherpa-onnx library, https://github.com/k2-fsa/sherpa-onnx, Apache-2.0.
+- Keyword-spotting model in app/src/main/assets/phrase/: the 3.3M zipformer released by the
+  sherpa-onnx project, trained on the GigaSpeech dataset, which has its own terms:
+  https://github.com/SpeechColab/GigaSpeech
+- ONNX Runtime, https://github.com/microsoft/onnxruntime, MIT.
+- AndroidX and Jetpack Compose, Apache-2.0.
+- Garmin Connect IQ Mobile SDK, used for the optional watch feature. It is proprietary and
+  covered by Garmin's own licence: https://developer.garmin.com/connect-iq/
+- openWakeWord models are NOT included. scripts/fetch-openwakeword.sh downloads them; the
+  "Hey Jarvis" model is CC BY-NC-SA 4.0 (personal, non-commercial use only).
+
+"Claude" is a trademark of Anthropic. "Garmin" and "Connect IQ" are trademarks of Garmin.
+This project is not affiliated with, or endorsed by, either company.

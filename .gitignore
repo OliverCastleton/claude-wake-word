@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+.idea/
+app/src/main/assets/openwakeword/*.onnx
+.env*
+*.jks
+*.keystore
+*.log
+.DS_Store
+.vscode/

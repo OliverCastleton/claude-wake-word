@@ -1,0 +1,5 @@
+# Copy to local.properties (which is git-ignored) and fill in.
+sdk.dir=/path/to/Android/Sdk
+
+# Shared secret with the watch app (watch/source/Key.mc). Any random hex string.
+watch.key=
